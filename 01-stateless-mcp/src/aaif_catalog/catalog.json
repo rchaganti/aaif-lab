@@ -1,0 +1,102 @@
+[
+  {
+    "name": "MCP",
+    "full_name": "Model Context Protocol",
+    "layer": "connect",
+    "kind": "spec",
+    "contributed_by": "Anthropic",
+    "joined": "2025-12-09",
+    "summary": "Connects agents to tools and data. The 2026-07-28 spec made the core stateless.",
+    "repo": "https://github.com/modelcontextprotocol"
+  },
+  {
+    "name": "AGENTS.md",
+    "full_name": "AGENTS.md",
+    "layer": "knowledge",
+    "kind": "spec",
+    "contributed_by": "OpenAI",
+    "joined": "2025-12-09",
+    "summary": "A Markdown file in a repository that tells coding agents how to build, test and follow its conventions.",
+    "repo": "https://github.com/agentsmd/agents.md"
+  },
+  {
+    "name": "goose",
+    "full_name": "goose",
+    "layer": "runtime",
+    "kind": "software",
+    "contributed_by": "Block",
+    "joined": "2025-12-09",
+    "summary": "Open source agent in Rust with a desktop app, CLI and API; recipes, subagents and 15+ providers.",
+    "repo": "https://github.com/aaif-goose/goose"
+  },
+  {
+    "name": "agentgateway",
+    "full_name": "agentgateway",
+    "layer": "govern",
+    "kind": "software",
+    "contributed_by": "Solo.io",
+    "joined": "2026-06-04",
+    "summary": "Rust control plane and data plane for MCP, A2A, LLM, HTTP and gRPC traffic.",
+    "repo": "https://github.com/agentgateway/agentgateway"
+  },
+  {
+    "name": "A2A",
+    "full_name": "Agent2Agent",
+    "layer": "connect",
+    "kind": "spec",
+    "contributed_by": "Google, via the Linux Foundation",
+    "joined": "2026-08-17",
+    "summary": "Agent-to-agent protocol: agent cards for discovery and task delegation across frameworks.",
+    "repo": "https://github.com/a2aproject/A2A"
+  },
+  {
+    "name": "Agent Router",
+    "full_name": "Agent Router (formerly Envoy AI Gateway)",
+    "layer": "govern",
+    "kind": "software",
+    "contributed_by": "Tetrate, Bloomberg",
+    "joined": "2026-09-09",
+    "summary": "Control plane on Envoy: OpenAI-compatible model API plus an MCP gateway, with token limits and failover.",
+    "repo": "https://github.com/theagentrouter/agent-router"
+  },
+  {
+    "name": "Agent Skills",
+    "full_name": "Agent Skills",
+    "layer": "knowledge",
+    "kind": "spec",
+    "contributed_by": "Anthropic",
+    "joined": "2026-10-22",
+    "summary": "Packages instructions, scripts and resources that agents load on demand.",
+    "repo": "https://github.com/agentskills/agentskills"
+  },
+  {
+    "name": "Open Responses",
+    "full_name": "Open Responses",
+    "layer": "models",
+    "kind": "spec",
+    "contributed_by": "OpenAI",
+    "joined": "2026-10-22",
+    "summary": "Multi-provider LLM API spec based on the Responses API: shared schema, streaming events and tool calls.",
+    "repo": "https://github.com/openresponses/openresponses"
+  },
+  {
+    "name": "OpenEnv",
+    "full_name": "OpenEnv",
+    "layer": "learn",
+    "kind": "software",
+    "contributed_by": "Hugging Face",
+    "joined": "2026-10-22",
+    "summary": "Containerised RL environments with a Gym-style reset/step/state API; some expose tools over MCP.",
+    "repo": "https://github.com/huggingface/OpenEnv"
+  },
+  {
+    "name": "OpenSandbox",
+    "full_name": "OpenSandbox",
+    "layer": "run",
+    "kind": "software",
+    "contributed_by": "Alibaba",
+    "joined": "2026-10-22",
+    "summary": "Sandbox platform with OpenAPI lifecycle and execution APIs, and Docker and Kubernetes backends.",
+    "repo": "https://github.com/opensandbox-group/OpenSandbox"
+  }
+]
